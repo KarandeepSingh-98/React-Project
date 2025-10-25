@@ -122,7 +122,7 @@ export default function Dashboard() {
   const handleEditCancel = () => setEditTask({ id: null, title: "", description: "", dueDate: "", priority: "Medium" });
 
   return (
-    <div className="max-w-6xl mx-auto p-6  bg-gray-900 to-gray-200 min-h-screen">
+    <div className="w-full p-6  bg-gray-900 to-gray-200 min-h-screen">
       {/* Stats */}
       <div className="mb-8 grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
         <div className="bg-white shadow-md rounded-xl p-4 font-semibold text-gray-800">
